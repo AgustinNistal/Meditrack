@@ -1,0 +1,47 @@
+{
+  "categorias": [
+    {
+      "nombre": "Analgésicos y Antipiréticos",
+      "medicamentos": [
+        {
+          "nombre_comercial": "Paracetamol",
+          "principio_activo": "Paracetamol",
+          "color": "#FF5252",
+          "tipo_administracion": "Oral",
+          "forma_farmaceutica": "Comprimido"
+        },
+        {
+          "nombre_comercial": "Ibuprofeno",
+          "principio_activo": "Ibuprofeno",
+          "color": "#448AFF",
+          "tipo_administracion": "Oral",
+          "forma_farmaceutica": "Cápsula"
+        }
+      ]
+    },
+    {
+      "nombre": "Antibióticos",
+      "medicamentos": [
+        {
+          "nombre_comercial": "Amoxicilina",
+          "principio_activo": "Amoxicilina",
+          "color": "#4CAF50",
+          "tipo_administracion": "Oral",
+          "forma_farmaceutica": "Suspensión"
+        }
+      ]
+    },
+    {
+      "nombre": "Cardiovasculares",
+      "medicamentos": [
+        {
+          "nombre_comercial": "Enalapril",
+          "principio_activo": "Enalapril",
+          "color": "#FFC107",
+          "tipo_administracion": "Oral",
+          "forma_farmaceutica": "Comprimido"
+        }
+      ]
+    }
+  ]
+}

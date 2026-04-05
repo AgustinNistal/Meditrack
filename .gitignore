@@ -1,0 +1,32 @@
+# Builds / outputs
+dist/
+build/
+out/
+**/dist/
+**/build/
+
+# Node (ya lo tenés, pero por si acaso)
+node_modules/
+**/node_modules/
+
+# Env
+.env
+.env.*
+**/.env
+**/.env.*
+backend/.env*
+frontend/.env*
+
+# IDE / editor / sistema
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# TypeScript / JS
+*.tsbuildinfo
+coverage/
+
+# Evitar incluir repos git embebidos
+**/.git
